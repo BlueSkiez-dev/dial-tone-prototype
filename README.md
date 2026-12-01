@@ -9,7 +9,7 @@ Offline-first PWA messenger that turns text into modem-style audio. License: MIT
   - Barlow Condensed
   - IBM Plex Sans
   - IBM Plex Mono
-- The four check words shown when joining a group come from the BIP-39 English word list (MIT licence). See [CREDITS.md](CREDITS.md).
+- The four check words shown when joining a group come from the BIP-39 English word list (MIT licence).
 
 ## Group key
 
